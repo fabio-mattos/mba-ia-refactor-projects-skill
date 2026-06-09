@@ -71,7 +71,7 @@ Passos:
    - Performance: N+1, transações faltando, ausência de paginação.
    - Qualidade: `except:` engolindo erros, validação duplicada, magic numbers, logging via print, imports mortos.
    - **APIs deprecated**: identifique usos de APIs obsoletas e recomende o equivalente moderno (callbacks vs promises/async, `type(x) == list` vs `isinstance`, SHA1/MD5 para senha vs bcrypt/argon2, `datetime.utcnow()` vs timezone-aware, SDK calls descontinuadas).
-4. Imprima o relatório completo na conversa no formato do template e **grave uma cópia** em `reports/audit-<nome-projeto>.md` (crie a pasta `reports/` se não existir). Esse arquivo é um entregável do desafio.
+4. Imprima o relatório completo na conversa no formato do template e **grave uma cópia** em `../reports/audit-<nome-projeto>.md` (crie a pasta `reports/` na raiz do repositório se não existir). Esse arquivo é um entregável do desafio.
 5. **Pause e peça confirmação explícita** antes de avançar:
 
    ```

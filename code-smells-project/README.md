@@ -52,9 +52,8 @@ Variáveis de ambiente opcionais (veja `.env.example`):
 │   └── errors.py              # Error handler centralizado (404, 405, AppError, 500)
 ├── app.py                     # Composition root (~20 linhas)
 ├── requirements.txt
-├── .env.example
-└── reports/
-    └── audit-code-smells-project.md
+└── .env.example
+# relatório de auditoria → ../reports/audit-project-1.md
 ```
 
 ## Validation

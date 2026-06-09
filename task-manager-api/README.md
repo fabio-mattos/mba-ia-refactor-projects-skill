@@ -57,8 +57,7 @@ python app.py               # sobe em http://localhost:5000
 │   └── notification_service.py
 ├── utils/
 │   └── helpers.py
-└── reports/
-    └── audit-task-manager.md     # Relatório de auditoria arquitetural
+└── reports/ → ../reports/audit-project-3.md  # Relatório de auditoria arquitetural
 ```
 
 ## Endpoints
@@ -90,7 +89,7 @@ python app.py               # sobe em http://localhost:5000
 
 ## Refatoração realizada
 
-O projeto passou por auditoria arquitetural e refatoração MVC. Detalhes completos em [`reports/audit-task-manager.md`](reports/audit-task-manager.md).
+O projeto passou por auditoria arquitetural e refatoração MVC. Detalhes completos em [`reports/audit-project-3.md`](../reports/audit-project-3.md).
 
 ### Anti-patterns corrigidos (21 de 26)
 
